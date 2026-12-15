@@ -1,0 +1,35 @@
+# данные
+data/
+*.gz
+*.tar
+*.csv
+*.parquet
+*.feather
+*.jsonl
+
+# артефакты и веса моделей
+artifacts/
+catboost_info/
+*.pkl
+*.npy
+*.npz
+*.pt
+*.pth
+*.cbm
+*.lgb
+*.bin
+*.safetensors
+
+# окружение
+.venv/
+venv/
+.env
+
+# кеши
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.cache/
+.DS_Store
+.idea/
+.vscode/
